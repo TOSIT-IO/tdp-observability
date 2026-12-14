@@ -15,7 +15,7 @@
   ansible.builtin.user:
     name: "{{ prometheus_user }}"
     group: "{{ prometheus_group }}"
-    shell: "/usr/sbin/nologin"
+    shell: "/sbin/nologin"
     home: "{{ prometheus_db_dir }}"
     system: true
     createhome: false

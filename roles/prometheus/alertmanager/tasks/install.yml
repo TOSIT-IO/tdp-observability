@@ -15,7 +15,7 @@
   ansible.builtin.user:
     name: "{{ alertmanager_user }}"
     group: "{{ alertmanager_group }}"
-    shell: "/usr/sbin/nologin"
+    shell: "/sbin/nologin"
     createhome: false
     system: true
 
